@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Environmental Awareness</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; padding: 0; line-height: 1.6; background: linear-gradient(to right, #e8f5e9, #f1f8e9); color: #222; }
+    header { background: linear-gradient(90deg, #2e7d32, #43a047); color: #fff; padding: 1rem; text-align: center; box-shadow: 0 2px 6px rgba(0,0,0,0.2); }
+    nav a { color: #fff; margin: 0 12px; text-decoration: none; font-weight: bold; transition: color 0.3s; }
+    nav a:hover { color: #c8e6c9; }
+    .container { width: 90%; max-width: 1000px; margin: 20px auto; }
+    h1, h2, h3 { color: #18471b; }
+    .card { background: #fff; padding: 20px; margin: 20px 0; border-radius: 10px; box-shadow: 0 4px 12px rgba(0,0,0,0.1); transition: transform 0.3s; }
+    .card:hover { transform: translateY(-4px); }
+    ul { padding-left: 20px; }
+    .btn { display: inline-block; background: #2e7d32; color: #fff; padding: 10px 16px; text-decoration: none; border-radius: 6px; transition: background 0.3s; }
+    .btn:hover { background: #1b5e20; }
+    footer { text-align: center; padding: 12px; background: #2e7d32; color: #fff; margin-top: 30px; font-size: 14px; }
+    form input, form textarea { width: 100%; padding: 10px; margin: 10px 0; border-radius: 6px; border: 1px solid #ccc; }
+    form button { background: #43a047; color: #fff; border: none; padding: 10px 16px; border-radius: 6px; cursor: pointer; transition: background 0.3s; }
+    form button:hover { background: #2e7d32; }
+    .highlight { background: #c8e6c9; padding: 4px 8px; border-radius: 4px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>🌍 Environmental Awareness</h1>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#actions">Actions</a>
+      <a href="#resources">Resources</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <div class="container">
+    <section id="about" class="card">
+      <h2>About Environmental Issues</h2>
+      <p>Our planet faces challenges like <span class="highlight">climate change</span>, <span class="highlight">pollution</span>, and <span class="highlight">biodiversity loss</span>. Awareness is the first step towards protecting our Earth for future generations.</p>
+      <ul>
+        <li><strong>Climate Change:</strong> Rising global temperatures and extreme weather.</li>
+        <li><strong>Pollution:</strong> Harmful effects on air, water, and soil.</li>
+        <li><strong>Biodiversity Loss:</strong> Threat to ecosystems and species survival.</li>
+      </ul>
+    </section>
+
+    <section id="actions" class="card">
+      <h2>Take Action</h2>
+      <ul>
+        <li>Switch to renewable energy and save electricity.</li>
+        <li>Walk, cycle, or use eco-friendly transport.</li>
+        <li>Plant trees and support local green projects.</li>
+        <li>Reduce plastic usage and recycle materials.</li>
+      </ul>
+      <a href="#contact" class="btn">🌱 Join the Movement</a>
+    </section>
+
+    <section id="resources" class="card">
+      <h2>Resources</h2>
+      <p>Explore these resources to learn more and get involved:</p>
+      <ul>
+        <li>🌐 Environmental NGOs and community initiatives</li>
+        <li>📚 Free online sustainability courses</li>
+        <li>♻ Government recycling guidelines</li>
+      </ul>
+    </section>
+
+    <section id="contact" class="card">
+      <h2>Contact Us</h2>
+      <p>Want to share your ideas or projects? Get in touch!</p>
+      <form onsubmit="event.preventDefault();alert('Thanks! We received your message.');this.reset()">
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea rows="4" placeholder="Your Message" required></textarea>
+        <button type="submit">Send</button>
+      </form>
+    </section>
+  </div>
+
+  <footer>
+    <p>&copy; <span id="year"></span> Environmental Awareness | Together for a Greener Future 🌱</p>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
+
+
